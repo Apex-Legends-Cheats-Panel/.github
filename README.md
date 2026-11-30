@@ -6,7 +6,7 @@ The actual functionality, available features, compatibility, and reliability of 
 
 ## 📥 Download Apex Legends Cheats Panel
 
-[![DOWNLOAD APEX LEGENDS CHEATS PANEL](https://img.shields.io/badge/DOWNLOAD-APEX_LEGENDS_CHEATS_PANEL-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD APEX LEGENDS CHEATS PANEL](https://img.shields.io/badge/DOWNLOAD-APEX_LEGENDS_CHEATS_PANEL-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 ⚠️ **Download Notice:** The supplied link and its contents have not been independently verified. Be careful when downloading unfamiliar third-party applications.
 
